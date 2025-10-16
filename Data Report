@@ -1,0 +1,26 @@
+Creating a report after model training is essential for documenting the process, results, and insights gained from your machine learning project. Here's a structured approach to help you create a comprehensive report:
+1.	Title  : Predictions  Data report  of the Train.csv
+     1 -	Dataset:The dataset used tain.csv.
+     2 - Date of submission : 16 / 10 / 2025
+2.	Introduction
+     This report summarizes the key steps and findings from the analysis and modeling     performed on the provided dataset. 
+3. Objective: 
+The goal was to predict the 'Predictions' column,  which indicates whether an individual is 'Rich' or 'Poor'.
+
+4.Data Preprocessing:
+The following preprocessing steps were performed:
+
+The 'id' column was dropped as it was deemed irrelevant for the prediction task.
+Categorical features were one-hot encoded to convert them into a numerical format suitable for machine learning models.
+
+5.Correlation Analysis:
+The correlation matrix for the encoded DataFrame was calculated and visualized to understand the relationships between features and the target variable ('Predictions_Rich').
+
+Machine Learning Model - Logistic Regression
+A Logistic Regression model was applied to the data:
+
+The data was split into training (80%) and testing (20%) sets.
+A Logistic Regression model was trained on the training data.
+The model was evaluated on the testing data using accuracy, precision, recall, and F1-score.
+Hyperparameter tuning was performed using GridSearchCV to find the best parameters for the Logistic Regression model.
+The tuned model was evaluated on the testing data.
